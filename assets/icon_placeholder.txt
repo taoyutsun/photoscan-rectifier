@@ -1,0 +1,3 @@
+Place a Windows .ico file here later, then update build.ps1 with:
+
+--icon "assets\app.ico"

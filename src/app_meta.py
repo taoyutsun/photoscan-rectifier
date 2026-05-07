@@ -1,0 +1,7 @@
+APP_TITLE = "PhotoScan Rectifier"
+APP_TITLE_ZH = "照片掃描校正器"
+AUTHOR_NAME = "Arthur Tao"
+AUTHOR_WEBSITE_URL = "https://taoyutsun.blogspot.com/"
+AUTHOR_FACEBOOK_URL = "https://facebook.com/arthurtaoyutsun"
+AUTHOR_REPO_URL = "https://github.com/taoyutsun/photoscan-rectifier"
+LICENSE_NAME = "MIT"
